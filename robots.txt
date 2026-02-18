@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://auburntrees.com/sitemap.xml
